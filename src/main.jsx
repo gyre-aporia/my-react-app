@@ -1,6 +1,6 @@
 import { createRoot } from 'react-dom/client'
-import App from './App.jsx'
+import TodoList from './todoList/Todolist';
 
 createRoot(document.getElementById('root')).render(
-  <App />
-)  
+  <TodoList/>
+)
